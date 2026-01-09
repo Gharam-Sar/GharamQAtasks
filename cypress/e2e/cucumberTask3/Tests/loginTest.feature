@@ -20,7 +20,7 @@ Feature: login functionality
 
     Scenario Outline: Validate that the user can't login to the website with an invalid password or invalid username
         When The user types invalid <username> in username input field
-        And The user types <password> in password input field
+        And The user types invalid <password> in password input field
         And The user clicks on login button
         Then The user should stay in login page
         And A validation message "Epic sadface: Username and password do not match any user in this service" should be shown
